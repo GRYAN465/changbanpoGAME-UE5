@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\UEGame\\new\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{36782825-7160-3E92-AD9A-D7E9AF354167}|Intermediate\\ProjectFiles\\Fighting.vcxproj|D:\\UEGame\\new\\Source\\Fighting\\LevelExit.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{36782825-7160-3E92-AD9A-D7E9AF354167}|Intermediate\\ProjectFiles\\Fighting.vcxproj|solutionrelative:Source\\Fighting\\LevelExit.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36782825-7160-3E92-AD9A-D7E9AF354167}|Intermediate\\ProjectFiles\\Fighting.vcxproj|D:\\UEGame\\new\\Source\\Fighting\\LevelExit.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{36782825-7160-3E92-AD9A-D7E9AF354167}|Intermediate\\ProjectFiles\\Fighting.vcxproj|solutionrelative:Source\\Fighting\\LevelExit.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LevelExit.cpp",
+              "DocumentMoniker": "D:\\UEGame\\new\\Source\\Fighting\\LevelExit.cpp",
+              "RelativeDocumentMoniker": "Source\\Fighting\\LevelExit.cpp",
+              "ToolTip": "D:\\UEGame\\new\\Source\\Fighting\\LevelExit.cpp",
+              "RelativeToolTip": "Source\\Fighting\\LevelExit.cpp",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-05-07T10:50:58.034Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LevelExit.h",
+              "DocumentMoniker": "D:\\UEGame\\new\\Source\\Fighting\\LevelExit.h",
+              "RelativeDocumentMoniker": "Source\\Fighting\\LevelExit.h",
+              "ToolTip": "D:\\UEGame\\new\\Source\\Fighting\\LevelExit.h",
+              "RelativeToolTip": "Source\\Fighting\\LevelExit.h",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-05-07T10:50:56.576Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
